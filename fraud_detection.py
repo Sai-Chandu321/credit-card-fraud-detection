@@ -1,5 +1,7 @@
 """Credit card fraud detection. Run: python fraud_detection.py (needs creditcard.csv here)."""
 import json
+import os
+os.makedirs("results", exist_ok=True)
 import joblib
 import matplotlib
 matplotlib.use("Agg")
