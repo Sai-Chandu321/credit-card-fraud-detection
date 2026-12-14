@@ -1,0 +1,34 @@
+{
+  "raw_rows": 284807,
+  "raw_frauds": 492,
+  "rows": 283726,
+  "best": "XGBoost + class weight",
+  "threshold": 0.9719592332839966,
+  "split": {
+    "train": [
+      170235,
+      342
+    ],
+    "val": [
+      56745,
+      57
+    ],
+    "test": [
+      56746,
+      74
+    ]
+  },
+  "no_model_cost": 7727.67,
+  "top_features": [
+    "V4",
+    "V14",
+    "V12",
+    "V10",
+    "V8",
+    "Amount",
+    "V17",
+    "V11",
+    "V7",
+    "V28"
+  ]
+}
